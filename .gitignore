@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+recordings/*.mp3
+recordings/*.ogg
+transcripts/*.jsonl
+run_results.json
+/env
+.env
